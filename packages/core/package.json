@@ -65,6 +65,7 @@
     "slate-history": "^0.66.0"
   },
   "devDependencies": {
-    "@types/is-hotkey": "^0.1.2"
+    "@types/is-hotkey": "^0.1.2",
+    "@types/minimatch": "^6.0.0"
   }
 }
